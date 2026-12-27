@@ -1,0 +1,342 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "rooms": "Chambres & Suites",
+    "roomsShort": "Chambres",
+    "dining": "Restauration",
+    "wellness": "Spa & Bien-être",
+    "wellnessShort": "Spa",
+    "meetings": "Réunions & Événements",
+    "meetingsShort": "Réunions",
+    "gallery": "Galerie",
+    "contact": "Contact",
+    "reservation": "Réserver"
+  },
+  "common": {
+    "skipToContent": "Aller au contenu principal",
+    "officialVisualPending": "Visuel officiel en attente",
+    "contentPending": "Information à confirmer par l’établissement",
+    "discover": "Découvrir",
+    "learnMore": "En savoir plus",
+    "contactUs": "Nous contacter",
+    "requestStay": "Demander un séjour",
+    "callHotel": "Appeler l’hôtel",
+    "sendEmail": "Envoyer un e-mail",
+    "whatsapp": "Écrire sur WhatsApp",
+    "viewOnMap": "Ouvrir dans Google Maps",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "changeLanguage": "Changer de langue",
+    "close": "Fermer",
+    "previous": "Image précédente",
+    "next": "Image suivante"
+  },
+  "seo": {
+    "home": {
+      "title": "Le Zénith Hôtel & Spa — Casablanca",
+      "description": "Votre séjour au cœur de Casablanca. Confort, hospitalité, restauration, spa avec piscine intérieure chauffée et réunions au Le Zénith Hôtel & Spa."
+    },
+    "rooms": {
+      "title": "Chambres & Suites — Le Zénith Hôtel & Spa Casablanca",
+      "description": "Découvrez les espaces d’hébergement du Le Zénith Hôtel & Spa à Casablanca et envoyez votre demande de réservation."
+    },
+    "dining": {
+      "title": "Restauration — Le Zénith Hôtel & Spa Casablanca",
+      "description": "L’offre de restauration et d’accueil du Le Zénith Hôtel & Spa à Casablanca. Contactez l’hôtel pour toute information pratique."
+    },
+    "wellness": {
+      "title": "Spa & Bien-être — Le Zénith Hôtel & Spa Casablanca",
+      "description": "Profitez de l’espace spa et de la piscine intérieure chauffée du Le Zénith Hôtel & Spa à Casablanca."
+    },
+    "meetings": {
+      "title": "Réunions & Événements — Le Zénith Hôtel & Spa Casablanca",
+      "description": "Organisez vos séjours professionnels, réunions et événements au Le Zénith Hôtel & Spa à Casablanca, Route d’El Jadida."
+    },
+    "gallery": {
+      "title": "Galerie — Le Zénith Hôtel & Spa Casablanca",
+      "description": "Découvrez les espaces du Le Zénith Hôtel & Spa à Casablanca : hôtel, chambres, restauration, spa et réunions."
+    },
+    "contact": {
+      "title": "Contact & Localisation — Le Zénith Hôtel & Spa Casablanca",
+      "description": "Adresse, téléphone, e-mail et plan d’accès du Le Zénith Hôtel & Spa à Lissasfa, Casablanca."
+    },
+    "reservation": {
+      "title": "Demande de réservation — Le Zénith Hôtel & Spa Casablanca",
+      "description": "Transmettez votre demande de séjour au Le Zénith Hôtel & Spa à Casablanca. Réponse directe par l’équipe réservation."
+    }
+  },
+  "hero": {
+    "kicker": "Casablanca · Maroc",
+    "title": "Votre séjour au cœur de Casablanca",
+    "description": "Découvrez une expérience alliant confort, hospitalité et bien-être au Le Zénith Hôtel & Spa.",
+    "primaryCta": "Réserver votre séjour",
+    "secondaryCta": "Découvrir l’hôtel"
+  },
+  "home": {
+    "intro": {
+      "kicker": "L’établissement",
+      "title": "Une adresse pensée pour l’accueil et le confort",
+      "description": "Situé Route d’El Jadida à Lissasfa, Le Zénith Hôtel & Spa réunit hospitalité d’affaires, hébergement confortable, restauration, espace bien-être avec piscine intérieure chauffée et espaces dédiés aux réunions.",
+      "detail": "Que votre déplacement à Casablanca soit professionnel ou personnel, notre équipe reste à votre écoute pour préparer votre séjour.",
+      "cta": "Nous contacter"
+    },
+    "rooms": {
+      "kicker": "Hébergement",
+      "title": "Chambres & Suites",
+      "description": "Des espaces pensés pour le repos et le travail. Les catégories définitives, superficies, équipements détaillés et tarifs seront publiés après validation officielle de l’établissement.",
+      "cta": "Voir les chambres"
+    },
+    "dining": {
+      "kicker": "Restauration",
+      "title": "Moments de table & convivialité",
+      "description": "Un espace de restauration conçu pour accompagner vos petits-déjeuners, déjeuners d’affaires et dîners à Casablanca. Le nom du restaurant, la carte et les horaires seront ajoutés après confirmation.",
+      "cta": "Découvrir la restauration"
+    },
+    "wellness": {
+      "kicker": "Bien-être",
+      "title": "Spa & piscine intérieure chauffée",
+      "description": "Accordez-vous une parenthèse de détente au sein de notre espace spa, doté d’une piscine intérieure chauffée accessible tout au long de l’année. Les modalités d’accès et l’offre de soins sont confirmées sur demande.",
+      "highlightPool": "Piscine intérieure chauffée",
+      "highlightSpa": "Espace spa & détente",
+      "cta": "Explorer le spa"
+    },
+    "meetings": {
+      "kicker": "Affaires & réceptions",
+      "title": "Réunions & Événements",
+      "description": "Le Zénith Hôtel & Spa accueille vos rendez-vous professionnels, séminaires et réunions à Casablanca. Contactez notre équipe pour obtenir les capacités exactes, disponibilités et configurations.",
+      "cta": "Organiser un événement"
+    },
+    "gallery": {
+      "kicker": "Aperçu",
+      "title": "Galerie de l’hôtel",
+      "description": "Parcourez en images les espaces du Le Zénith Hôtel & Spa : façade, réception, chambres, restauration, spa et salles de conférence.",
+      "cta": "Ouvrir la galerie complète"
+    },
+    "location": {
+      "kicker": "Localisation",
+      "title": "Nous trouver à Casablanca",
+      "description": "Retrouvez Le Zénith Hôtel & Spa sur la Route d’El Jadida, Angle 1077, à Lissasfa, Casablanca."
+    }
+  },
+  "rooms": {
+    "kicker": "Hébergement",
+    "title": "Chambres & Suites",
+    "subtitle": "Un cadre reposant pour vos séjours d’affaires et de détente à Casablanca.",
+    "intro": "Cette page présente la structure éditoriale de l’offre d’hébergement du Le Zénith Hôtel & Spa. Afin de garantir une information exacte, aucune catégorie, surface, liste d’équipements ni tarification n’a été inventée.",
+    "noticeTitle": "Informations en attente de validation",
+    "noticeBody": "Remplacez les trois fiches ci-dessous par les catégories officielles de chambres et suites, leurs superficies, équipements confirmés et tarifs fournis par la direction de l’hôtel.",
+    "statusLabel": "Fiche modifiable",
+    "slots": {
+      "slot1": {
+        "index": "01",
+        "title": "Catégorie de chambre à confirmer",
+        "description": "Emplacement prévu pour la description officielle de la première catégorie d’hébergement (vue, literie, configuration et confort).",
+        "amenitiesLabel": "Équipements confirmés : à renseigner",
+        "priceLabel": "Tarif communiqué sur demande"
+      },
+      "slot2": {
+        "index": "02",
+        "title": "Catégorie de chambre à confirmer",
+        "description": "Emplacement prévu pour la description officielle de la deuxième catégorie d’hébergement, adaptée aux séjours professionnels ou prolongés.",
+        "amenitiesLabel": "Équipements confirmés : à renseigner",
+        "priceLabel": "Tarif communiqué sur demande"
+      },
+      "slot3": {
+        "index": "03",
+        "title": "Catégorie de suite à confirmer",
+        "description": "Emplacement prévu pour la description officielle de l’offre suite ou chambre supérieure (espaces de vie, services et prestations confirmées).",
+        "amenitiesLabel": "Équipements confirmés : à renseigner",
+        "priceLabel": "Tarif communiqué sur demande"
+      }
+    },
+    "cta": "Faire une demande de réservation",
+    "inquiryBanner": {
+      "title": "Vous préparez un séjour à Casablanca ?",
+      "description": "Transmettez vos dates et préférences à notre service réservation pour recevoir une proposition personnalisée."
+    }
+  },
+  "dining": {
+    "kicker": "Restauration",
+    "title": "Restauration & Hospitalité",
+    "subtitle": "Des espaces dédiés aux repas, rendez-vous professionnels et instants de pause.",
+    "intro": "Le Zénith Hôtel & Spa propose un espace de restauration au service de ses hôtes et visiteurs à Casablanca. Les noms officiels, cartes, menus et horaires d’ouverture seront intégrés dès confirmation par l’établissement.",
+    "noticeTitle": "Détails à confirmer par l’hôtel",
+    "noticeBody": "Aucun nom de restaurant fictif, menu, tarif ou horaire n’est affiché ici. Cette structure est prête à accueillir les informations vérifiées.",
+    "sections": {
+      "restaurant": {
+        "kicker": "Table principale",
+        "title": "Espace restaurant",
+        "description": "Description officielle du restaurant, de sa cuisine et de son ambiance à compléter après validation de l’établissement.",
+        "hours": "Horaires d’ouverture : à confirmer"
+      },
+      "bar": {
+        "kicker": "Convivialité",
+        "title": "Espace bar & salon",
+        "description": "Présence, offre et horaires du bar ou lounge à renseigner uniquement après confirmation officielle de l’hôtel.",
+        "hours": "Disponibilité et horaires : à confirmer"
+      }
+    },
+    "ctaTitle": "Une question sur la restauration ?",
+    "ctaDescription": "Contactez notre équipe pour toute demande relative aux repas de groupe, déjeuners d’affaires ou informations pratiques.",
+    "ctaButton": "Contacter l’établissement"
+  },
+  "wellness": {
+    "kicker": "Spa & Bien-être",
+    "title": "Spa & piscine intérieure chauffée",
+    "subtitle": "Un espace de calme et de ressourcement au cœur de votre séjour à Casablanca.",
+    "intro": "Le Zénith Hôtel & Spa met à la disposition de ses clients un espace spa ainsi qu’une piscine intérieure chauffée, conçus pour offrir un moment de détente après une journée de travail ou de visite.",
+    "facilitiesTitle": "Installations confirmées",
+    "facilities": {
+      "pool": {
+        "title": "Piscine intérieure chauffée",
+        "description": "Bassin couvert et chauffé permettant de profiter d’un moment de relaxation quelle que soit la saison. Les horaires et conditions d’accès sont communiqués par la réception."
+      },
+      "spa": {
+        "title": "Espace spa",
+        "description": "Un espace dédié au bien-être et au repos. La carte officielle des prestations, durées et tarifs sera publiée après validation par la direction du spa."
+      }
+    },
+    "noticeTitle": "Carte des soins & horaires",
+    "noticeBody": "Aucun tarif de soin, menu de massage ni horaire d’exploitation n’a été inventé. Rapprochez-vous de notre équipe pour connaître les prestations actuellement disponibles.",
+    "ctaTitle": "Renseignements bien-être",
+    "ctaDescription": "Écrivez-nous ou appelez la réception pour vérifier l’accès à la piscine intérieure chauffée et à l’espace spa durant votre séjour.",
+    "ctaButton": "Envoyer une demande"
+  },
+  "meetings": {
+    "kicker": "Affaires & Événements",
+    "title": "Réunions & Événements",
+    "subtitle": "Un cadre professionnel à Casablanca pour accueillir vos collaborateurs et partenaires.",
+    "intro": "Le Zénith Hôtel & Spa accompagne l’organisation de vos réunions, séminaires et rencontres professionnelles à Casablanca, dans un environnement soigné et accessible depuis la Route d’El Jadida.",
+    "pillarsTitle": "Accompagnement sur mesure",
+    "pillars": {
+      "corporate": {
+        "index": "01",
+        "title": "Hospitalité d’affaires",
+        "description": "Un accueil coordonné combinant salles de réunion, hébergement sur place et restauration selon vos besoins confirmés."
+      },
+      "spaces": {
+        "index": "02",
+        "title": "Espaces de réunion",
+        "description": "Les surfaces exactes, capacités par disposition et équipements techniques seront affichés dès transmission des fiches officielles."
+      },
+      "inquiry": {
+        "index": "03",
+        "title": "Devis & organisation",
+        "description": "Notre équipe traite chaque demande individuellement afin de confirmer les disponibilités et les prestations adaptées à votre événement."
+      }
+    },
+    "noticeTitle": "Caractéristiques techniques à confirmer",
+    "noticeBody": "Aucune capacité de salle, liste d’équipements audiovisuels ni formule tarifaire fictive n’est mentionnée. Contactez l’hôtel pour recevoir la brochure événementielle officielle.",
+    "ctaTitle": "Préparer une réunion ou un événement",
+    "ctaDescription": "Partagez vos dates souhaitées et vos besoins afin que notre équipe puisse vous répondre directement."
+  },
+  "gallery": {
+    "kicker": "Découverte visuelle",
+    "title": "Galerie",
+    "subtitle": "Espaces officiels du Le Zénith Hôtel & Spa — Casablanca.",
+    "intro": "Découvrez les espaces du Le Zénith Hôtel & Spa à Casablanca : façade, hall d’accueil, chambres et suites, restaurant et bar, piscine intérieure chauffée, spa et salles de conférence.",
+    "filters": {
+      "all": "Tout",
+      "hotel": "Hôtel",
+      "rooms": "Chambres",
+      "dining": "Restauration",
+      "spa": "Spa",
+      "meetings": "Réunions"
+    },
+    "pendingHint": "Remplacer dans src/config/images.ts",
+    "emptyCategory": "Aucun visuel disponible dans cette catégorie."
+  },
+  "contact": {
+    "kicker": "Contact & Localisation",
+    "title": "Nous contacter",
+    "subtitle": "Notre équipe est à votre disposition pour toute demande d’information ou de séjour.",
+    "infoTitle": "Coordonnées officielles",
+    "addressLabel": "Adresse",
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "whatsappLabel": "WhatsApp",
+    "whatsappCta": "Contacter via WhatsApp",
+    "mapTitle": "Plan d’accès — Lissasfa, Casablanca",
+    "form": {
+      "title": "Envoyer un message",
+      "subtitle": "Remplissez ce formulaire pour transmettre une question à l’établissement.",
+      "name": "Nom complet",
+      "namePlaceholder": "Votre nom et prénom",
+      "email": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+212 ...",
+      "subject": "Objet",
+      "subjects": {
+        "general": "Renseignement général",
+        "reservation": "Demande de séjour",
+        "spa": "Spa & piscine intérieure chauffée",
+        "dining": "Restauration",
+        "meetings": "Réunions & événements"
+      },
+      "message": "Message",
+      "messagePlaceholder": "Précisez votre demande...",
+      "submit": "Envoyer le message",
+      "submitting": "Préparation...",
+      "errorRequired": "Veuillez renseigner tous les champs obligatoires.",
+      "errorEmail": "Veuillez saisir une adresse e-mail valide.",
+      "successTitle": "Message préparé pour l’établissement",
+      "successBody": "Votre demande a bien été enregistrée localement (référence {ref}). Aucun serveur d’envoi n’étant encore connecté, vous pouvez également transmettre votre message directement par e-mail ou téléphone.",
+      "sendAnother": "Nouveau message"
+    }
+  },
+  "reservation": {
+    "kicker": "Demande de réservation",
+    "title": "Réserver votre séjour",
+    "subtitle": "Transmettez votre souhait de séjour au Le Zénith Hôtel & Spa à Casablanca.",
+    "disclaimerTitle": "Demande sans confirmation immédiate",
+    "disclaimerBody": "Ce formulaire envoie une demande de réservation. Il n’affiche ni disponibilité en temps réel ni tarification automatique : notre équipe vous contactera pour confirmer votre séjour.",
+    "fields": {
+      "checkIn": "Date d’arrivée",
+      "checkOut": "Date de départ",
+      "adults": "Adultes",
+      "children": "Enfants",
+      "roomPreference": "Préférence de chambre",
+      "roomOptions": {
+        "toConfirm": "À définir avec l’hôtel",
+        "business": "Séjour professionnel",
+        "couple": "Séjour à deux",
+        "family": "Séjour en famille",
+        "suite": "Suite (selon disponibilités)"
+      },
+      "guestName": "Nom complet",
+      "guestNamePlaceholder": "Votre nom et prénom",
+      "email": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+212 ...",
+      "message": "Message complémentaire",
+      "messagePlaceholder": "Précisez vos horaires estimés, besoins professionnels ou accès spa souhaité..."
+    },
+    "submit": "Envoyer la demande de réservation",
+    "submitting": "Envoi de la demande...",
+    "validation": {
+      "required": "Veuillez renseigner votre nom, vos dates, votre e-mail et votre téléphone.",
+      "dates": "La date de départ doit être postérieure à la date d’arrivée.",
+      "email": "Veuillez saisir une adresse e-mail valide."
+    },
+    "success": {
+      "title": "Demande de réservation enregistrée",
+      "reference": "Référence temporaire",
+      "body": "Attention : ceci n’est pas une confirmation définitive de réservation. Notre service réservation vérifie les disponibilités manuellement. En attendant la connexion à la messagerie du serveur, vous pouvez nous écrire directement à reservation@lezenithhotel.com ou appeler le +212 522 89 49 49.",
+      "mailtoCta": "Ouvrir cette demande par e-mail",
+      "newRequest": "Modifier ou créer une nouvelle demande"
+    },
+    "quickHelp": {
+      "title": "Besoin d’une réponse rapide ?",
+      "description": "Joignez directement le service réservation du Le Zénith Hôtel & Spa par téléphone, e-mail ou WhatsApp."
+    }
+  },
+  "footer": {
+    "tagline": "Hospitalité d’affaires, hébergement, restauration, spa avec piscine intérieure chauffée et espaces de réunions à Casablanca.",
+    "navigation": "Navigation",
+    "contact": "Coordonnées",
+    "rights": "© 2026 Le Zénith Hôtel & Spa — Casablanca. Tous droits réservés.",
+    "note": "Les tarifs, menus, horaires et capacités sont communiqués sur demande auprès de l’établissement."
+  }
+}

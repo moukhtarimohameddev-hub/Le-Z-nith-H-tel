@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy: #14243A;
+  --color-navy-light: #1F3554;
+  --color-navy-dark: #0D1929;
+
+  --color-gold: #C5A46D;
+  --color-gold-dark: #A6864F;
+  --color-gold-soft: #E5D6BA;
+
+  --color-ivory: #F7F5F0;
+  --color-ivory-dark: #ECE7DC;
+
+  --color-charcoal: #242424;
+  --color-muted: #5C5C5C;
+  --color-hairline: #E0DBD0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-arabic);
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4,
+  html[dir="rtl"] .font-serif {
+    font-family: var(--font-arabic);
+    letter-spacing: 0;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal;
+    font-feature-settings: "liga" 1, "kern" 1;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-navy;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  .container-editorial {
+    @apply max-w-3xl mx-auto px-5 sm:px-8;
+  }
+
+  .section-space {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+
+  .section-space-compact {
+    @apply py-14 md:py-20;
+  }
+
+  .kicker {
+    @apply text-xs font-medium tracking-[0.22em] uppercase text-gold-dark;
+  }
+
+  .heading-hero {
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+    @apply font-serif font-normal leading-[1.08] tracking-[-0.01em];
+  }
+
+  .heading-section {
+    font-size: clamp(2rem, 3.4vw, 3rem);
+    @apply font-serif font-normal leading-[1.15];
+  }
+
+  .heading-card {
+    @apply text-2xl font-serif font-medium leading-snug text-navy;
+  }
+
+  .lead-text {
+    @apply text-base md:text-lg leading-relaxed text-muted;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-navy text-white text-sm font-medium tracking-[0.06em]
+           hover:bg-navy-light transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-gold text-navy-dark text-sm font-medium tracking-[0.06em]
+           hover:bg-gold-soft transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 border border-white/60 text-white text-sm font-medium tracking-[0.06em]
+           hover:bg-white hover:text-navy transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer;
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 border border-navy text-navy text-sm font-medium tracking-[0.06em]
+           hover:bg-navy hover:text-white transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer;
+  }
+
+  .form-label {
+    @apply block text-xs font-medium tracking-[0.12em] uppercase text-navy mb-2;
+  }
+
+  .form-control {
+    @apply w-full px-4 py-3.5 bg-white border border-hairline text-charcoal text-sm
+           placeholder:text-muted/60 focus:border-navy focus:outline-none transition-colors duration-200;
+  }
+
+  .editorial-divider {
+    @apply h-px w-12 bg-gold;
+  }
+}

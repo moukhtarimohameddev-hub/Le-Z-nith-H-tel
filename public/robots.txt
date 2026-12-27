@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update with the official production domain once confirmed:
+# Sitemap: https://www.lezenithhotel.com/sitemap.xml

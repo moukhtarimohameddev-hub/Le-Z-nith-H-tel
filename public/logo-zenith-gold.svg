@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" fill="none">
+  <defs>
+    <linearGradient id="goldFill" x1="160" y1="20" x2="400" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAD8AB"/>
+      <stop offset="45%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#9A783C"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="80" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#C5A46D"/>
+      <stop offset="75%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Scalloped heritage medallion inspired by official reference -->
+  <g transform="translate(280 78)">
+    <path
+      d="M0 -56 C7 -56 12 -49 19 -46 C26 -43 34 -45 39 -40 C44 -35 42 -27 45 -20 C48 -13 56 -7 56 0 C56 7 48 13 45 20 C42 27 44 35 39 40 C34 45 26 43 19 46 C12 49 7 56 0 56 C-7 56 -12 49 -19 46 C-26 43 -34 45 -39 40 C-44 35 -42 27 -45 20 C-48 13 -56 7 -56 0 C-56 -7 -48 -13 -45 -20 C-42 -27 -44 -35 -39 -40 C-34 -45 -26 -43 -19 -46 C-12 -49 -7 -56 0 -56 Z"
+      fill="url(#goldFill)"
+    />
+    <path
+      d="M0 -46 C6 -46 10 -40 16 -38 C22 -35 28 -37 32 -33 C36 -29 35 -22 37 -16 C40 -10 46 -6 46 0 C46 6 40 10 37 16 C35 22 36 29 32 33 C28 37 22 35 16 38 C10 40 6 46 0 46 C-6 46 -10 40 -16 38 C-22 35 -28 37 -32 33 C-36 29 -35 22 -37 16 C-40 10 -46 6 -46 0 C-46 -6 -40 -10 -37 -16 C-35 -22 -36 -29 -32 -33 C-28 -37 -22 -35 -16 -38 C-10 -40 -6 -46 0 -46 Z"
+      fill="none"
+      stroke="#14243A"
+      stroke-opacity="0.28"
+      stroke-width="1"
+    />
+    <!-- Intertwined calligraphic ZH monogram -->
+    <text
+      x="-1"
+      y="16"
+      text-anchor="middle"
+      fill="#14243A"
+      font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+      font-style="italic"
+      font-weight="600"
+      font-size="46"
+      letter-spacing="-4"
+    >ZH</text>
+  </g>
+
+  <!-- Primary Wordmark -->
+  <text x="280" y="196" text-anchor="middle" fill="url(#goldFill)">
+    <tspan font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="60" font-weight="500">Le </tspan>
+    <tspan font-family="'Cormorant Garamond', Georgia, serif" font-size="54" font-weight="500" letter-spacing="2">Zénith Hôtel</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text
+    x="280"
+    y="224"
+    text-anchor="middle"
+    fill="#C5A46D"
+    font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+    font-size="13"
+    letter-spacing="7"
+    font-weight="500"
+  >&amp; SPA · CASABLANCA</text>
+
+  <!-- Tapered gold rules flanking 4 heritage stars -->
+  <polygon points="96,252 214,249.5 214,254.5" fill="url(#goldFill)"/>
+  <polygon points="464,252 346,249.5 346,254.5" fill="url(#goldFill)"/>
+
+  <g fill="url(#goldFill)" transform="translate(280 252)">
+    <path d="M-36 -7 L-34.1 -1.8 L-28.7 -1.8 L-33 1.4 L-31.3 6.5 L-36 3.3 L-40.7 6.5 L-39 1.4 L-43.3 -1.8 L-37.9 -1.8 Z"/>
+    <path d="M-12 -7 L-10.1 -1.8 L-4.7 -1.8 L-9 1.4 L-7.3 6.5 L-12 3.3 L-16.7 6.5 L-15 1.4 L-19.3 -1.8 L-13.9 -1.8 Z"/>
+    <path d="M12 -7 L13.9 -1.8 L19.3 -1.8 L15 1.4 L16.7 6.5 L12 3.3 L7.3 6.5 L9 1.4 L4.7 -1.8 L10.1 -1.8 Z"/>
+    <path d="M36 -7 L37.9 -1.8 L43.3 -1.8 L39 1.4 L40.7 6.5 L36 3.3 L31.3 6.5 L33 1.4 L28.7 -1.8 L34.1 -1.8 Z"/>
+  </g>
+</svg>
